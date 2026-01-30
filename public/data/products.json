@@ -1,0 +1,258 @@
+[
+    {
+        "id": 1,
+        "name": "Manchego",
+        "origin": "Italy",
+        "characteristics": {
+            "pairing": "Wine",
+            "age": "26 months",
+            "fat-content": 33
+        },
+        "price": {
+            "preu": 10.49,
+            "discount": 15
+        },
+        "image": "manchego.png",
+        "score": 2
+    },
+    {
+        "id": 2,
+        "name": "Mozzarella",
+        "origin": "England",
+        "characteristics": {
+            "pairing": "Nuts",
+            "age": "35 months",
+            "fat-content": 29
+        },
+        "price": {
+            "preu": 6.49,
+            "discount": 10
+        },
+        "image": "mozzarella.png",
+        "score": 1
+    },
+    {
+        "id": 3,
+        "name": "Parmesan",
+        "origin": "France",
+        "characteristics": {
+            "pairing": "Crackers",
+            "age": "36 months",
+            "fat-content": 31
+        },
+        "price": {
+            "preu": 13.49,
+            "discount": 20
+        },
+        "image": "parmesan.png",
+        "score": 6
+    },
+    {
+        "id": 4,
+        "name": "Provolone",
+        "origin": "England",
+        "characteristics": {
+            "pairing": "Fruit",
+            "age": "4 months",
+            "fat-content": 20
+        },
+        "price": {
+            "preu": 7.49,
+            "discount": 20
+        },
+        "image": "provolone.png",
+        "score": 3
+    },
+    {
+        "id": 5,
+        "name": "Ricotta",
+        "origin": "France",
+        "characteristics": {
+            "pairing": "Crackers",
+            "age": "2 months",
+            "fat-content": 28
+        },
+        "price": {
+            "preu": 6.99,
+            "discount": 15
+        },
+        "image": "ricotta.png",
+        "score": 4
+    },
+    {
+        "id": 6,
+        "name": "Roquefort",
+        "origin": "Spain",
+        "characteristics": {
+            "pairing": "Nuts",
+            "age": "1 months",
+            "fat-content": 24
+        },
+        "price": {
+            "preu": 12.99,
+            "discount": 30
+        },
+        "image": "roquefort.png",
+        "score": 7
+    },
+    {
+        "id": 7,
+        "name": "Brie",
+        "origin": "Switzerland",
+        "characteristics": {
+            "pairing": "Crackers",
+            "age": "31 months",
+            "fat-content": 33
+        },
+        "price": {
+            "preu": 8.99,
+            "discount": 15
+        },
+        "image": "brie.png",
+        "score": 2
+    },
+    {
+        "id": 8,
+        "name": "Taleggio",
+        "origin": "Spain",
+        "characteristics": {
+            "pairing": "Fruits",
+            "age": "13 months",
+            "fat-content": 20
+        },
+        "price": {
+            "preu": 11.99,
+            "discount": 25
+        },
+        "image": "taleggio.png",
+        "score": 3
+    },
+    {
+        "id": 9,
+        "name": "Manchego2",
+        "origin": "Italy",
+        "characteristics": {
+            "pairing": "Wine",
+            "age": "26 months",
+            "fat-content": 33
+        },
+        "price": {
+            "preu": 10.49,
+            "discount": 15
+        },
+        "image": "manchego.png",
+        "score": 2
+    },
+    {
+        "id": 10,
+        "name": "Mozzarella2",
+        "origin": "England",
+        "characteristics": {
+            "pairing": "Nuts",
+            "age": "35 months",
+            "fat-content": 29
+        },
+        "price": {
+            "preu": 6.49,
+            "discount": 10
+        },
+        "image": "mozzarella.png",
+        "score": 1
+    },
+    {
+        "id": 11,
+        "name": "Parmesan2",
+        "origin": "France",
+        "characteristics": {
+            "pairing": "Crackers",
+            "age": "36 months",
+            "fat-content": 31
+        },
+        "price": {
+            "preu": 13.49,
+            "discount": 20
+        },
+        "image": "parmesan.png",
+        "score": 6
+    },
+    {
+        "id": 12,
+        "name": "Provolone2",
+        "origin": "England",
+        "characteristics": {
+            "pairing": "Fruit",
+            "age": "4 months",
+            "fat-content": 20
+        },
+        "price": {
+            "preu": 7.49,
+            "discount": 20
+        },
+        "image": "provolone.png",
+        "score": 3
+    },
+    {
+        "id": 13,
+        "name": "Ricotta2",
+        "origin": "France",
+        "characteristics": {
+            "pairing": "Crackers",
+            "age": "2 months",
+            "fat-content": 28
+        },
+        "price": {
+            "preu": 6.99,
+            "discount": 15
+        },
+        "image": "ricotta.png",
+        "score": 4
+    },
+    {
+        "id": 14,
+        "name": "Roquefort2",
+        "origin": "Spain",
+        "characteristics": {
+            "pairing": "Nuts",
+            "age": "1 months",
+            "fat-content": 24
+        },
+        "price": {
+            "preu": 12.99,
+            "discount": 30
+        },
+        "image": "roquefort.png",
+        "score": 7
+    },
+    {
+        "id": 15,
+        "name": "Brie2",
+        "origin": "Switzerland",
+        "characteristics": {
+            "pairing": "Crackers",
+            "age": "31 months",
+            "fat-content": 33
+        },
+        "price": {
+            "preu": 8.99,
+            "discount": 15
+        },
+        "image": "brie.png",
+        "score": 2
+    },
+    {
+        "id": 16,
+        "name": "Taleggio2",
+        "origin": "Spain",
+        "characteristics": {
+            "pairing": "Fruits",
+            "age": "13 months",
+            "fat-content": 20
+        },
+        "price": {
+            "preu": 11.99,
+            "discount": 25
+        },
+        "image": "taleggio.png",
+        "score": 3
+    }
+]
